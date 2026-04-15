@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAFSI Furniture | Luxury Home Interiors</title>
+    <meta name="description" content="Discover premium luxury furniture for your home. Shop our exclusive collection of living room, bedroom, and dining sets. Order directly via WhatsApp.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">JAFSI<span>FURNITURE</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#order">How to Order</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="https://wa.me/9746846464" target="_blank" class="btn-outline">Contact Us</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">Elevate Your Living <br><span>With Elegance</span></h1>
+            <p class="fade-in delay-1">Exquisite handcrafted furniture designed for those who appreciate the finer things in life.</p>
+            <div class="hero-btns fade-in delay-2">
+                <a href="#products" class="btn-primary">Explore Collection</a>
+                <a href="#order" class="btn-text">View Process →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="collections" class="categories">
+        <div class="section-header">
+            <h2>Our Collections</h2>
+            <div class="line"></div>
+        </div>
+        <div class="category-grid">
+            <div class="category-card" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=800');">
+                <div class="cat-content">
+                    <h3>Living Room</h3>
+                    <a href="#products" class="btn-link">View All</a>
+                </div>
+            </div>
+            <div class="category-card" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1505691938895-1758d7eaa511?auto=format&fit=crop&q=80&w=800');">
+                <div class="cat-content">
+                    <h3>Bedroom</h3>
+                    <a href="#products" class="btn-link">View All</a>
+                </div>
+            </div>
+            <div class="category-card" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1534081333815-ae5019106622?auto=format&fit=crop&q=80&w=800');">
+                <div class="cat-content">
+                    <h3>Dining Space</h3>
+                    <a href="#products" class="btn-link">View All</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="products" class="products">
+        <div class="section-header">
+            <h2>Featured Pieces</h2>
+            <p>Select a piece to order directly via WhatsApp</p>
+        </div>
+        <div class="product-grid" id="product-list">
+            <!-- Products will be injected by JS or hardcoded -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&q=80&w=600" alt="Velvet Sofa">
+                    <div class="hover-overlay">
+                        <button class="order-btn" data-product="Royal Velvet Sofa">Order on WhatsApp</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Royal Velvet Sofa</h3>
+                    <p class="price">$1,299</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1581539250439-c96689b516dd?auto=format&fit=crop&q=80&w=600" alt="Marble Coffee Table">
+                    <div class="hover-overlay">
+                        <button class="order-btn" data-product="Carrara Marble Coffee Table">Order on WhatsApp</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Carrara Marble Coffee Table</h3>
+                    <p class="price">$450</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&q=80&w=600" alt="Nordic Bed Frame">
+                    <div class="hover-overlay">
+                        <button class="order-btn" data-product="Nordic Oak Bed Frame">Order on WhatsApp</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Nordic Oak Bed Frame</h3>
+                    <p class="price">$899</p>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&q=80&w=600" alt="Executive Desk">
+                    <div class="hover-overlay">
+                        <button class="order-btn" data-product="Executive Walnut Desk">Order on WhatsApp</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Executive Walnut Desk</h3>
+                    <p class="price">$720</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Session -->
+    <section id="order" class="order-guide">
+        <div class="container">
+            <div class="order-content">
+                <div class="order-text">
+                    <h2>Seamless Ordering</h2>
+                    <p>We've made it easy for you to get your dream furniture. Simply browse our collection, pick your favorite items, and click "Order on WhatsApp".</p>
+                    <ul class="steps">
+                        <li><span>1</span> <strong>Browse:</strong> Find the perfect piece for your home.</li>
+                        <li><span>2</span> <strong>Contact:</strong> Click the WhatsApp button to chat with us.</li>
+                        <li><span>3</span> <strong>Confirm:</strong> We'll finalize the details and delivery with you.</li>
+                    </ul>
+                    <a href="https://wa.me/9746846464?text=Hello%21%20I%20would%20like%20to%20know%20more%20about%20your%20furniture%20collection." target="_blank" class="btn-whatsapp">Chat with Us Now</a>
+                </div>
+                <div class="order-image">
+                    <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&q=80&w=800" alt="Ordering Process">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">JAFSI<span>FURNITURE</span></div>
+                <p>Curating comfort and luxury for modern homes since 2010.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#collections">Collections</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#order">Order Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Info</h4>
+                <p>9746846464</p>
+                <p>support@jafsi.com</p>
+                <div class="socials">
+                    <a href="#">Fb</a>
+                    <a href="#">Ig</a>
+                    <a href="#">Tw</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 JAFSI Furniture. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
